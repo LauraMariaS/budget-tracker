@@ -46,4 +46,4 @@ def get_all_transactions():
             id=row['id']
         ) for row in rows
     ]
-   return transactions
+    return transactions
